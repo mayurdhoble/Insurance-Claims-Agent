@@ -1,0 +1,134 @@
+========================================================
+         AUTOMOBILE LOSS NOTICE — FNOL REPORT
+              ACORD 2 (2016/10) — Page 1 of 1
+========================================================
+
+AGENCY INFORMATION
+------------------
+Agency Name       : Pinnacle Risk Advisors
+Agency Code       : PRA-8812
+Contact Name      : Derek Owens
+Phone (Business)  : (713) 555-0340
+E-Mail            : d.owens@pinnaclerisk.com
+
+CARRIER INFORMATION
+-------------------
+Carrier           : Continental Shield Insurance
+NAIC Code         : [NOT PROVIDED]
+Policy Number     : CSI-TX-2023-554190
+Line of Business  : Personal Auto
+
+INSURED LOCATION CODE : HOU-TX-003
+DATE (MM/DD/YYYY)     : 04/02/2024
+
+========================================================
+INSURED
+========================================================
+Name              : Maria Elena Castillo
+Mailing Address   : 2230 Westheimer Rd, Apt 7B, Houston, TX 77098
+Date of Birth     : [NOT PROVIDED]
+Primary Phone     : (713) 555-0877  [Cell]
+Secondary Phone   : [NOT PROVIDED]
+Primary E-Mail    : mcastillo77@personalmail.com
+Policy Effective  : [NOT PROVIDED]
+
+========================================================
+CONTACT
+========================================================
+Name              : Maria Elena Castillo  (same as insured)
+When to Contact   : Evenings after 5pm
+
+========================================================
+LOSS DETAILS
+========================================================
+Date of Loss      : 03/30/2024
+Time of Loss      : [NOT PROVIDED — insured unsure of exact time]
+Location          : Near the intersection of Westheimer Rd and Gessner Dr, Houston TX
+Country           : USA
+Police/Fire Contacted : No
+Report Number     : N/A
+
+Description of Accident:
+  The insured states that while parking in a shopping center lot near
+  Gessner Drive, an unknown vehicle sideswiped her car and fled the
+  scene without leaving any contact information. The insured discovered
+  the damage when she returned from shopping approximately 45 minutes
+  later. No witnesses were identified at the time of discovery.
+
+========================================================
+INSURED VEHICLE
+========================================================
+Year              : 2018
+Make              : Chevrolet
+Model             : Malibu
+Body Type         : Sedan
+VIN               : [NOT PROVIDED]
+Plate Number      : TX-MEC 3390
+State             : TX
+Purpose of Use    : Personal
+Used with Permission : Yes
+Relation to Insured  : Self
+Driver's License  : [NOT PROVIDED]
+
+Owner Name        : Maria Elena Castillo  (same as insured)
+Driver Name       : Not applicable — parked vehicle
+
+Damage Description:
+  Deep scratch and paint transfer along the entire driver-side door panel.
+  Side mirror housing cracked. Minor dent on rear quarter panel.
+  Vehicle remains driveable.
+
+Estimate Amount   : $6,200.00
+When Can Vehicle Be Seen : Contact insured to schedule
+Where Can Vehicle Be Seen: 2230 Westheimer Rd, Apt 7B, Houston TX 77098
+
+Child Passenger Restraint System (Child Seat):
+  1. Was a child seat installed?  Yes
+  2. Was child seat in use?       No
+  3. Did child seat sustain loss? No
+
+Other Insurance on Vehicle:
+  Carrier       : [NOT PROVIDED]
+  Policy Number : [NOT PROVIDED]
+
+========================================================
+OTHER VEHICLE / PROPERTY DAMAGED
+========================================================
+  Unknown — hit-and-run, fleeing vehicle not identified.
+
+========================================================
+INJURED PARTIES
+========================================================
+  None reported.
+
+========================================================
+WITNESSES / PASSENGERS
+========================================================
+  None identified.
+
+========================================================
+CLAIM INFORMATION
+========================================================
+Claim Type        : [NOT PROVIDED — agent to classify]
+Initial Estimate  : $6,200.00
+Attachments       : 5 photos of damage taken by insured on mobile phone
+
+Reported By       : Maria Elena Castillo (Insured)
+Reported To       : Derek Owens, Pinnacle Risk Advisors
+
+========================================================
+ADJUSTER NOTES
+========================================================
+  Several mandatory fields are incomplete. Insured could not recall
+  time of loss and VIN was not available at time of report. Policy
+  effective dates need verification from system. Follow-up required.
+
+========================================================
+FRAUD NOTICE
+========================================================
+Any person who knowingly presents a false or fraudulent claim for
+payment of a loss is guilty of a crime. (Applicable per Texas law)
+
+========================================================
+END OF FNOL DOCUMENT
+========================================================

@@ -1,0 +1,156 @@
+========================================================
+         AUTOMOBILE LOSS NOTICE — FNOL REPORT
+              ACORD 2 (2016/10) — Page 1 of 1
+========================================================
+
+AGENCY INFORMATION
+------------------
+Agency Name       : Horizon Insurance Group
+Agency Code       : HIG-4421
+Contact Name      : Sarah Mitchell
+Phone (Business)  : (312) 555-0192
+E-Mail            : s.mitchell@horizonins.com
+
+CARRIER INFORMATION
+-------------------
+Carrier           : BlueStar Auto Insurance Co.
+NAIC Code         : 14832
+Policy Number     : BSA-2024-087431
+Line of Business  : Personal Auto
+
+INSURED LOCATION CODE : CHI-IL-001
+DATE (MM/DD/YYYY)     : 03/15/2024
+
+========================================================
+INSURED
+========================================================
+Name              : James R. Thornton
+Mailing Address   : 4820 Maple Avenue, Chicago, IL 60614
+Date of Birth     : 06/22/1981
+Primary Phone     : (312) 555-0748  [Cell]
+Secondary Phone   : (312) 555-0192  [Business]
+Primary E-Mail    : james.thornton@email.com
+Policy Effective  : 01/01/2024 to 12/31/2024
+
+========================================================
+CONTACT
+========================================================
+Name              : James R. Thornton  (same as insured)
+When to Contact   : Weekdays 9am – 6pm
+
+========================================================
+LOSS DETAILS
+========================================================
+Date of Loss      : 03/14/2024
+Time of Loss      : 02:35 PM
+Location          : 1200 N. Lake Shore Drive, Chicago, IL 60610
+Country           : USA
+Police/Fire Contacted : Yes
+Report Number     : CPD-2024-034821
+
+Description of Accident:
+  On the afternoon of March 14th, the insured was traveling northbound
+  on Lake Shore Drive at approximately 30 mph when the vehicle ahead
+  braked suddenly due to a pedestrian crossing. The insured was unable
+  to stop in time and made rear-end contact with the vehicle ahead
+  (a 2021 Honda Accord, silver, plate IL-ABC 4421). Both drivers pulled
+  over safely. No injuries were reported. Police arrived within 10 minutes
+  and filed a report. Weather conditions were clear and road was dry.
+
+========================================================
+INSURED VEHICLE
+========================================================
+Year              : 2020
+Make              : Toyota
+Model             : Camry
+Body Type         : Sedan
+VIN               : 4T1B11HK8LU889234
+Plate Number      : IL-JRT 8821
+State             : IL
+Purpose of Use    : Personal
+Used with Permission : Yes
+Relation to Insured  : Self
+Date of Birth (Driver): 06/22/1981
+Driver's License  : T123456789  IL
+
+Owner Name        : James R. Thornton  (same as insured)
+Driver Name       : James R. Thornton  (same as owner)
+
+Damage Description:
+  Front bumper cracked and displaced, hood slightly bent, front grille
+  broken, left headlight assembly shattered. Airbags did not deploy.
+  Vehicle is driveable but unsafe for highway use.
+
+Estimate Amount   : $8,750.00
+When Can Vehicle Be Seen : Immediately — vehicle at residence
+Where Can Vehicle Be Seen: 4820 Maple Avenue, Chicago, IL 60614
+
+Child Passenger Restraint System (Child Seat):
+  1. Was a child seat installed?  No
+  2. Was child seat in use?       No
+  3. Did child seat sustain loss? No
+
+Other Insurance on Vehicle:
+  Carrier       : N/A
+  Policy Number : N/A
+
+========================================================
+OTHER VEHICLE / PROPERTY DAMAGED
+========================================================
+Veh #     : 2
+Year      : 2021
+Make      : Honda
+Model     : Accord
+Body Type : Sedan
+VIN       : 1HGCV1F30MA021984
+Plate     : IL-ABC 4421
+State     : IL
+
+Owner Name     : Patricia L. Nguyen
+Owner Address  : 870 W. Fullerton Ave, Chicago, IL 60614
+Owner Phone    : (312) 555-0394  [Cell]
+Owner E-Mail   : p.nguyen@webmail.com
+
+Driver Name    : Patricia L. Nguyen  (same as owner)
+
+Damage Description:
+  Rear bumper and trunk lid dented. Tail-light assembly cracked on
+  driver side. Estimated $4,200 in damage (third-party estimate).
+
+Estimate Amount : $4,200.00
+Other Veh/Prop Ins: Yes
+Carrier/Agency  : StateFarm
+Policy Number   : SF-IL-7734829
+
+========================================================
+INJURED PARTIES
+========================================================
+  None reported.
+
+========================================================
+WITNESSES / PASSENGERS
+========================================================
+Name / Address           : Michael O'Brien, 1145 N. Clark St, Chicago, IL 60610
+Phone                    : (312) 555-0821
+Pedestrian / Ins Veh / Other Veh: Other (bystander)
+
+========================================================
+CLAIM INFORMATION
+========================================================
+Claim Type        : Property Damage (Automobile)
+Initial Estimate  : $8,750.00
+Attachments       : Police report CPD-2024-034821, Photos (12 images)
+
+Reported By       : James R. Thornton (Insured)
+Reported To       : Sarah Mitchell, Horizon Insurance Group
+
+========================================================
+FRAUD NOTICE
+========================================================
+Any person who knowingly presents a false or fraudulent claim for
+payment of a loss is guilty of a crime and may be subject to fines
+and confinement in prison. (Applicable per state law — IL)
+
+========================================================
+END OF FNOL DOCUMENT
+========================================================

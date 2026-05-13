@@ -1,0 +1,181 @@
+========================================================
+         AUTOMOBILE LOSS NOTICE — FNOL REPORT
+              ACORD 2 (2016/10) — Page 1 of 1
+========================================================
+
+AGENCY INFORMATION
+------------------
+Agency Name       : Metro Claims Agency
+Agency Code       : MCA-5503
+Contact Name      : Linda Hartwell
+Phone (Business)  : (305) 555-0212
+E-Mail            : l.hartwell@metroclaims.com
+
+CARRIER INFORMATION
+-------------------
+Carrier           : Southeastern Auto Underwriters
+NAIC Code         : 29104
+Policy Number     : SAU-FL-2024-100382
+Line of Business  : Personal Auto
+
+INSURED LOCATION CODE : MIA-FL-007
+DATE (MM/DD/YYYY)     : 05/10/2024
+
+========================================================
+INSURED
+========================================================
+Name              : Brandon K. Whitfield
+Mailing Address   : 8801 Biscayne Blvd, Apt 22D, Miami, FL 33138
+Date of Birth     : 11/03/1979
+Primary Phone     : (305) 555-0634  [Cell]
+Secondary Phone   : (305) 555-0101  [Home]
+Primary E-Mail    : bkwhitfield@domainmail.net
+Policy Effective  : 02/01/2024 to 01/31/2025
+
+========================================================
+CONTACT
+========================================================
+Name              : Brandon K. Whitfield  (same as insured)
+When to Contact   : Any time — preferred cell
+
+========================================================
+LOSS DETAILS
+========================================================
+Date of Loss      : 05/08/2024
+Time of Loss      : 11:20 PM
+Location          : NW 7th Avenue & NW 54th Street, Miami, FL 33127
+Country           : USA
+Police/Fire Contacted : Yes
+Report Number     : MPD-2024-117834
+
+Description of Accident:
+  The insured reports that he was traveling southbound on NW 7th Avenue
+  when a vehicle ran a red light and struck him on the passenger side.
+  However, the responding officer's notes indicate inconsistent statements
+  from both drivers regarding the direction of travel and traffic light
+  status. A third-party witness stated the collision appeared staged —
+  both vehicles were reportedly seen parked together approximately one
+  block away roughly 15 minutes before the incident. The witness also
+  noted that the impact damage appears inconsistent with the reported
+  speed of 45 mph; the deformation pattern suggests a much lower-speed
+  or stationary impact. The insured has filed two prior claims within
+  the past 18 months, both involving similar intersection collisions at
+  night. Fraud indicators are present and this claim requires investigation
+  before any settlement proceeds.
+
+========================================================
+INSURED VEHICLE
+========================================================
+Year              : 2019
+Make              : BMW
+Model             : 5 Series
+Body Type         : Sedan
+VIN               : WBAJA7C56KG895441
+Plate Number      : FL-BKW 9910
+State             : FL
+Purpose of Use    : Personal
+Used with Permission : Yes
+Relation to Insured  : Self
+Date of Birth (Driver): 11/03/1979
+Driver's License  : W800-471-79-245-0  FL
+
+Owner Name        : Brandon K. Whitfield  (same as insured)
+Driver Name       : Brandon K. Whitfield  (same as owner)
+
+Damage Description:
+  Passenger-side door heavily dented. B-pillar creased. Window glass
+  shattered. Side curtain airbag deployed on passenger side.
+  Vehicle is not driveable — transported to secure impound lot pending
+  investigation clearance.
+
+Estimate Amount   : $31,500.00
+When Can Vehicle Be Seen : By appointment — vehicle at Miami Impound Lot 4
+Where Can Vehicle Be Seen: 1200 NW 20th Street, Miami, FL 33142
+
+Child Passenger Restraint System (Child Seat):
+  1. Was a child seat installed?  No
+  2. Was child seat in use?       No
+  3. Did child seat sustain loss? No
+
+Other Insurance on Vehicle:
+  Carrier       : N/A
+  Policy Number : N/A
+
+========================================================
+OTHER VEHICLE / PROPERTY DAMAGED
+========================================================
+Veh #     : 2
+Year      : 2017
+Make      : Ford
+Model     : Fusion
+Body Type : Sedan
+VIN       : 3FA6P0HD7HR189023
+Plate     : FL-QRS 7721
+State     : FL
+
+Owner Name     : Darnell A. Rivers
+Owner Address  : 1455 NW 62nd St, Miami, FL 33147
+Owner Phone    : (305) 555-0588  [Cell]
+Owner E-Mail   : d.rivers.mia@webbox.net
+
+Driver Name    : Darnell A. Rivers  (same as owner)
+
+Damage Description:
+  Front bumper scraped and hood crumpled. Left headlight broken.
+  Minor frame damage reported by first responders.
+
+Estimate Amount : $9,800.00
+Other Veh/Prop Ins: Yes
+Carrier/Agency  : Geico
+Policy Number   : GEI-FL-4421009-2
+
+========================================================
+INJURED PARTIES
+========================================================
+Name / Address    : Brandon K. Whitfield, 8801 Biscayne Blvd Apt 22D, Miami FL 33138
+Phone             : (305) 555-0634
+Age               : 44
+Extent of Injury  : Reported cervical strain (whiplash) — seeking medical evaluation
+Ins Veh           : Yes
+Other Veh         : No
+Pedestrian        : No
+
+========================================================
+WITNESSES / PASSENGERS
+========================================================
+Name / Address    : Anonymous witness — declined to provide personal info
+Phone             : (305) 555-0000  [unverified]
+Other (Specify)   : Witness to alleged staged collision, statement given to MPD
+
+========================================================
+CLAIM INFORMATION
+========================================================
+Claim Type        : Property Damage + Bodily Injury
+Initial Estimate  : $31,500.00
+Attachments       : Police report MPD-2024-117834, impound photos,
+                    prior claim history (2 claims on file), witness statement
+
+Reported By       : Brandon K. Whitfield (Insured)
+Reported To       : Linda Hartwell, Metro Claims Agency
+
+========================================================
+SIU REFERRAL NOTES
+========================================================
+  This claim has been flagged for Special Investigations Unit (SIU)
+  review based on the following indicators:
+  - Witness alleges the collision was staged
+  - Inconsistent statements between drivers per officer's notes
+  - Damage pattern inconsistent with reported speed
+  - Two prior similar claims within 18 months
+  - Late-night collision in a low-traffic area with no cameras
+
+========================================================
+FRAUD NOTICE
+========================================================
+Any person who knowingly presents a false or fraudulent claim for
+payment of a loss is guilty of a felony of the third degree.
+(Applicable per Florida Statute § 817.234)
+
+========================================================
+END OF FNOL DOCUMENT
+========================================================
